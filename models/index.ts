@@ -196,6 +196,5 @@ export * from './TravelRuleInfoPartyBankModel';
 export * from './WorkflowBankModel';
 export * from './WorkflowStateBankModel';
 export * from './WorkflowTypeBankModel';
-export * from './WorkflowWithDetailsAllOfBankModel';
 export * from './WorkflowWithDetailsBankModel';
 export * from './WorkflowsListBankModel';
