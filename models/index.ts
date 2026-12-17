@@ -48,6 +48,7 @@ export * from './DepositBankAccountRoutingNumberTypeBankModel';
 export * from './DepositBankAccountStateBankModel';
 export * from './EffectiveRateBankModel';
 export * from './ErrorResponseBankModel';
+export * from './ErrorResponseDetailsBankModel';
 export * from './ExecutionBankModel';
 export * from './ExecutionListBankModel';
 export * from './ExecutionTravelRuleInfoBankModel';
