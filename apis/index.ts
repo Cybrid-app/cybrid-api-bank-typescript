@@ -7,6 +7,7 @@ export * from './DepositAddressesBankApi';
 export * from './DepositBankAccountsBankApi';
 export * from './ExecutionsBankApi';
 export * from './ExternalBankAccountsBankApi';
+export * from './ExternalWalletGroupsBankApi';
 export * from './ExternalWalletsBankApi';
 export * from './FilesBankApi';
 export * from './IdentityVerificationsBankApi';
